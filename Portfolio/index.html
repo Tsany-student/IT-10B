@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Portfolio - Tsani</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            primary: '#6B21A8',
+            secondary: '#9333EA',
+          },
+        },
+      },
+    }
+  </script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="bg-white text-gray-900 dark:bg-gray-900 dark:text-white transition-colors duration-500">
+
+  <header class="fixed top-0 w-full bg-white dark:bg-gray-800 shadow z-50 transition-colors duration-500">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+      <h1 class="text-2xl font-bold text-primary">Portofolio</h1>
+      <div class="flex items-center space-x-4">
+        <nav class="hidden md:flex space-x-6">
+          <a href="#home" class="hover:text-primary">Home</a>
+          <a href="#projects" class="hover:text-primary">Projects</a>
+          <a href="#contact" class="hover:text-primary">Contact</a>
+        </nav>
+        <button id="darkToggle" class="p-2 rounded-full bg-gray-200 dark:bg-gray-600 transition-colors duration-500">
+          🌙
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="pt-28 pb-20 text-center transition-colors duration-500">
+    <h2 class="text-4xl md:text-5xl font-bold mb-4">Halo, saya <span class="text-primary">Tsani</span></h2>
+    <p class="text-lg md:text-xl mb-4" id="typingText"></p>
+    <a href="#projects" class="bg-primary text-white px-6 py-3 rounded-full mt-4 inline-block hover:bg-secondary transition-colors duration-500">Lihat Proyek</a>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="py-20 bg-gray-100 dark:bg-gray-800 transition-colors duration-500">
+    <div class="max-w-5xl mx-auto px-6">
+      <h2 class="text-3xl font-bold text-center mb-10">Proyek Saya</h2>
+
+      <!-- Filter Buttons -->
+      <div class="flex justify-center mb-8 space-x-4">
+        <button onclick="filterProjects('all')" class="filter-btn bg-primary text-white px-4 py-2 rounded">Semua</button>
+        <button onclick="filterProjects('web')" class="filter-btn bg-gray-300 dark:bg-gray-700 px-4 py-2 rounded">Web</button>
+        <button onclick="filterProjects('ui')" class="filter-btn bg-gray-300 dark:bg-gray-700 px-4 py-2 rounded">UI</button>
+      </div>
+
+     <!-- Project Cards -->
+<div id="projectGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+  <!-- 3 kartu awal dengan gambar -->
+  <div class="project-card" data-category="web">
+    <div class="bg-white dark:bg-gray-700 p-4 rounded shadow hover:shadow-lg transition-colors duration-500">
+      <img src="c:\Users\DELL\Downloads\all file\NewHtml\html\images\MR ELEKTRONIK.PNG" alt="Website Toko Online" class="rounded mb-3">
+    </div>
+  </div>
+
+  <div class="project-card" data-category="ui">
+    <div class="bg-white dark:bg-gray-700 p-4 rounded shadow hover:shadow-lg transition-colors duration-500">
+      <img src="c:\Users\DELL\Downloads\all file\NewHtml\html\images\Portfolio.PNG" alt="Dashboard Admin UI" class="rounded mb-3">
+    </div>
+  </div>
+
+  <div class="project-card" data-category="web">
+    <div class="bg-white dark:bg-gray-700 p-4 rounded shadow hover:shadow-lg transition-colors duration-500">
+      <img src="c:\Users\DELL\Downloads\all file\NewHtml\html\images\Slicinggg.PNG" alt="Blog Pribadi" class="rounded mb-3">
+    </div>
+  </div>
+</div>
+
+
+  <!-- About Me Section -->
+  <section id="about" class="py-20 bg-white dark:bg-gray-900 transition-colors duration-500">
+    <div class="max-w-4xl mx-auto px-6 text-center">
+      <h2 class="text-3xl font-bold mb-6">Tentang Saya</h2>
+      <p class="text-gray-700 dark:text-gray-300 mb-4">
+        Saya seorang Frontend Developer & UI Designer yang fokus pada pembuatan aplikasi web modern dengan pengalaman HTML, CSS, JavaScript, dan framework terbaru.
+      </p>
+      <p class="text-gray-700 dark:text-gray-300">
+        Senang menciptakan desain yang responsif, interaktif, dan selalu belajar teknologi baru untuk meningkatkan kualitas proyek.
+      </p>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="py-20 bg-gray-100 dark:bg-gray-800 transition-colors duration-500">
+    <div class="max-w-5xl mx-auto px-6">
+      <h2 class="text-3xl font-bold text-center mb-10">Skills</h2>
+      <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+        <div class="bg-white dark:bg-gray-700 p-6 rounded shadow text-center">
+          <h3 class="text-xl font-semibold mb-2">HTML & CSS</h3>
+          <p class="text-gray-700 dark:text-gray-300">Layout responsif dan modern.</p>
+        </div>
+        <div class="bg-white dark:bg-gray-700 p-6 rounded shadow text-center">
+          <h3 class="text-xl font-semibold mb-2">JavaScript</h3>
+          <p class="text-gray-700 dark:text-gray-300">DOM Manipulation, ES6+, API.</p>
+        </div>
+        <div class="bg-white dark:bg-gray-700 p-6 rounded shadow text-center">
+          <h3 class="text-xl font-semibold mb-2">Tailwind CSS</h3>
+          <p class="text-gray-700 dark:text-gray-300">Utility-first cepat dan konsisten.</p>
+        </div>
+        <div class="bg-white dark:bg-gray-700 p-6 rounded shadow text-center">
+          <h3 class="text-xl font-semibold mb-2">React JS</h3>
+          <p class="text-gray-700 dark:text-gray-300">SPA interaktif dengan komponen reusable.</p>
+        </div>
+        <div class="bg-white dark:bg-gray-700 p-6 rounded shadow text-center">
+          <h3 class="text-xl font-semibold mb-2">UI/UX Design</h3>
+          <p class="text-gray-700 dark:text-gray-300">Antarmuka menarik & pengalaman optimal.</p>
+        </div>
+        <div class="bg-white dark:bg-gray-700 p-6 rounded shadow text-center">
+          <h3 class="text-xl font-semibold mb-2">Version Control</h3>
+          <p class="text-gray-700 dark:text-gray-300">Git & GitHub untuk manajemen proyek.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section id="testimonials" class="py-20 bg-white dark:bg-gray-900 transition-colors duration-500">
+    <div class="max-w-6xl mx-auto px-6 text-center">
+      <h2 class="text-3xl font-bold mb-10">Testimoni</h2>
+      <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+        <div class="bg-gray-100 dark:bg-gray-700 p-6 rounded shadow">
+          <p class="text-gray-700 dark:text-gray-200 mb-4">"Tsani sangat profesional, proyek selesai tepat waktu."</p>
+          <p class="font-bold">- Andi, Jakarta</p>
+        </div>
+        <div class="bg-gray-100 dark:bg-gray-700 p-6 rounded shadow">
+          <p class="text-gray-700 dark:text-gray-200 mb-4">"UI menarik dan mudah digunakan, sangat puas!"</p>
+          <p class="font-bold">- Siti, Bandung</p>
+        </div>
+        <div class="bg-gray-100 dark:bg-gray-700 p-6 rounded shadow">
+          <p class="text-gray-700 dark:text-gray-200 mb-4">"Website responsif dan modern."</p>
+          <p class="font-bold">- Rudi, Surabaya</p>
+        </div>
+        <!-- Tambahkan 9+ testimonial untuk memperpanjang -->
+      </div>
+    </div>
+  </section>
+
+
+<!-- TESTIMONIAL SECTION -->
+<section class="py-12 bg-white dark:bg-gray-800">
+  <div class="max-w-6xl mx-auto px-6">
+    <h2 class="text-3xl font-bold mb-8 text-center text-gray-800 dark:text-white">Testimoni Klien</h2>
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+      <div class="bg-gray-100 dark:bg-gray-700 p-6 rounded shadow">
+        <p class="text-gray-700 dark:text-gray-200 mb-4">"Tsani sangat kreatif dalam mendesain UI/UX."</p>
+        <p class="font-bold">- Budi, Bandung</p>
+      </div>
+      <div class="bg-gray-100 dark:bg-gray-700 p-6 rounded shadow">
+        <p class="text-gray-700 dark:text-gray-200 mb-4">"Website yang dibuat mudah digunakan dan cepat."</p>
+        <p class="font-bold">- Rina, Jakarta</p>
+      </div>
+      <div class="bg-gray-100 dark:bg-gray-700 p-6 rounded shadow">
+        <p class="text-gray-700 dark:text-gray-200 mb-4">"Kerja cepat dan profesional, sangat puas."</p>
+        <p class="font-bold">- Joko, Surabaya</p>
+      </div>
+      <!-- Tambahkan lebih banyak testimonial di sini -->
+    </div>
+  </div>
+</section>
+
+<!-- FAQ SECTION -->
+<section class="py-12 bg-gray-50 dark:bg-gray-900">
+  <div class="max-w-4xl mx-auto px-6">
+    <h2 class="text-3xl font-bold mb-8 text-center text-gray-800 dark:text-white">Pertanyaan Umum</h2>
+    <div class="space-y-4">
+      <details class="bg-white dark:bg-gray-700 p-4 rounded shadow">
+        <summary class="font-semibold cursor-pointer">Apakah Tsani menerima proyek internasional?</summary>
+        <p class="mt-2 text-gray-700 dark:text-gray-200">Ya, saya bisa bekerja secara remote dengan klien luar negeri.</p>
+      </details>
+      <details class="bg-white dark:bg-gray-700 p-4 rounded shadow">
+        <summary class="font-semibold cursor-pointer">Apakah ada garansi proyek?</summary>
+        <p class="mt-2 text-gray-700 dark:text-gray-200">Ya, perbaikan minor disediakan selama 1 bulan.</p>
+      </details>
+      <!-- Tambahkan lebih banyak FAQ di sini -->
+    </div>
+  </div>
+</section>
+
+<!-- Ulangi hingga 10–12 FAQ -->
+
+<!-- Section Awards -->
+<section id="awards" class="py-20 bg-gray-100 dark:bg-gray-800 transition-colors duration-500">
+  <div class="max-w-5xl mx-auto px-6 text-center">
+    <h2 class="text-3xl font-bold mb-10">Awards & Recognition</h2>
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+      <div class="bg-white dark:bg-gray-700 p-6 rounded shadow">
+        <h3 class="font-semibold text-xl mb-2">Best UI Design 2023</h3>
+        <p class="text-gray-700 dark:text-gray-200">Diberikan oleh WebAwards Indonesia.</p>
+      </div>
+      <div class="bg-white dark:bg-gray-700 p-6 rounded shadow">
+        <h3 class="font-semibold text-xl mb-2">Top Frontend Developer</h3>
+        <p class="text-gray-700 dark:text-gray-200">Penghargaan freelance platform tahun 2024.</p>
+      </div>
+      <div class="bg-white dark:bg-gray-700 p-6 rounded shadow">
+        <h3 class="font-semibold text-xl mb-2">Design Excellence</h3>
+        <p class="text-gray-700 dark:text-gray-200">Diberikan atas proyek dashboard admin UI.</p>
+      </div>
+      <!-- Tambahkan 3–4 kartu awards lainnya -->
+    </div>
+  </div>
+</section>
+
+<!-- Section Blog Preview -->
+<section id="blog" class="py-20 bg-white dark:bg-gray-900 transition-colors duration-500">
+  <div class="max-w-5xl mx-auto px-6 text-center">
+    <h2 class="text-3xl font-bold mb-10">Blog Preview</h2>
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+      <div class="bg-gray-100 dark:bg-gray-700 p-6 rounded shadow">
+        <h3 class="text-xl font-semibold mb-2">Tips UI Modern</h3>
+        <p class="text-gray-700 dark:text-gray-200">Belajar desain UI modern dengan Tailwind CSS.</p>
+      </div>
+      <div class="bg-gray-100 dark:bg-gray-700 p-6 rounded shadow">
+        <h3 class="text-xl font-semibold mb-2">Frontend Best Practices</h3>
+        <p class="text-gray-700 dark:text-gray-200">Tips membangun website cepat dan responsif.</p>
+      </div>
+      <div class="bg-gray-100 dark:bg-gray-700 p-6 rounded shadow">
+        <h3 class="text-xl font-semibold mb-2">JavaScript ES6+</h3>
+        <p class="text-gray-700 dark:text-gray-200">Fitur terbaru JavaScript yang wajib diketahui.</p>
+      </div>
+      <!-- Tambahkan 3–4 blog post lagi -->
+    </div>
+  </div>
+</section>
+
+<!-- Certificates Carousel -->
+<section id="certificates" class="py-20 bg-gray-100 dark:bg-gray-800 transition-colors duration-500">
+  <div class="max-w-6xl mx-auto px-6 text-center">
+    <h2 class="text-3xl font-bold mb-10">Certificates</h2>
+
+    <div class="relative overflow-hidden" id="certificates-carousel">
+      <div id="certificatesInner" class="flex transition-transform duration-500 ease-in-out">
+        <!-- Certificate 1 -->
+        <div class="flex-shrink-0 w-full px-4 md:w-full">
+          <div class="bg-white dark:bg-gray-700 p-6 rounded shadow max-w-md mx-auto">
+            <h3 class="font-semibold text-xl mb-2">Frontend Development</h3>
+            <p class="text-gray-700 dark:text-gray-200">Certification from FreeCodeCamp 2023.</p>
+          </div>
+        </div>
+        <!-- Certificate 2 -->
+        <div class="flex-shrink-0 w-full px-4 md:w-full">
+          <div class="bg-white dark:bg-gray-700 p-6 rounded shadow max-w-md mx-auto">
+            <h3 class="font-semibold text-xl mb-2">UI/UX Design</h3>
+            <p class="text-gray-700 dark:text-gray-200">Adobe XD Professional Certificate 2022.</p>
+          </div>
+        </div>
+        <!-- Certificate 3 -->
+        <div class="flex-shrink-0 w-full px-4 md:w-full">
+          <div class="bg-white dark:bg-gray-700 p-6 rounded shadow max-w-md mx-auto">
+            <h3 class="font-semibold text-xl mb-2">JavaScript ES6+</h3>
+            <p class="text-gray-700 dark:text-gray-200">Modern JS Course by Udemy 2023.</p>
+          </div>
+        </div>
+        <!-- Certificate 4 -->
+        <div class="flex-shrink-0 w-full px-4 md:w-full">
+          <div class="bg-white dark:bg-gray-700 p-6 rounded shadow max-w-md mx-auto">
+            <h3 class="font-semibold text-xl mb-2">React JS</h3>
+            <p class="text-gray-700 dark:text-gray-200">React Advanced Training 2023.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Navigation Buttons -->
+      <button id="certPrev" class="absolute top-1/2 left-2 transform -translate-y-1/2 bg-purple-700 text-white p-3 rounded-full shadow hover:bg-purple-800 z-10">
+        ‹
+      </button>
+      <button id="certNext" class="absolute top-1/2 right-2 transform -translate-y-1/2 bg-purple-700 text-white p-3 rounded-full shadow hover:bg-purple-800 z-10">
+        ›
+      </button>
+  </div>
+</section>
+
+
+
+<!-- Section Fun Facts -->
+<section id="funfacts" class="py-20 bg-white dark:bg-gray-900 transition-colors duration-500">
+  <div class="max-w-4xl mx-auto px-6 text-center">
+    <h2 class="text-3xl font-bold mb-10">Fun Facts</h2>
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6">
+      <div class="bg-gray-100 dark:bg-gray-700 p-6 rounded shadow">
+        <h3 class="text-xl font-semibold mb-2">50+</h3>
+        <p class="text-gray-700 dark:text-gray-200">Proyek selesai</p>
+      </div>
+      <div class="bg-gray-100 dark:bg-gray-700 p-6 rounded shadow">
+        <h3 class="text-xl font-semibold mb-2">10+</h3>
+        <p class="text-gray-700 dark:text-gray-200">Klien puas</p>
+      </div>
+      <div class="bg-gray-100 dark:bg-gray-700 p-6 rounded shadow">
+        <h3 class="text-xl font-semibold mb-2">5+</h3>
+        <p class="text-gray-700 dark:text-gray-200">Award diterima</p>
+      </div>
+      <div class="bg-gray-100 dark:bg-gray-700 p-6 rounded shadow">
+        <h3 class="text-xl font-semibold mb-2">3+</h3>
+        <p class="text-gray-700 dark:text-gray-200">Proyek freelance internasional</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<br>
+
+<!-- Wrapper untuk Testimonial Cards -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 mb-12">
+  <div class="bg-gray-100 dark:bg-gray-700 p-6 rounded shadow">
+    <p class="text-gray-700 dark:text-gray-200 mb-4">"Tsani selalu mengerti kebutuhan desain kami."</p>
+    <p class="font-bold">- Aulia, Jakarta</p>
+  </div>
+  <div class="bg-gray-100 dark:bg-gray-700 p-6 rounded shadow">
+    <p class="text-gray-700 dark:text-gray-200 mb-4">"Website berjalan cepat dan responsif di semua perangkat."</p>
+    <p class="font-bold">- Riko, Bandung</p>
+  </div>
+  <div class="bg-gray-100 dark:bg-gray-700 p-6 rounded shadow">
+    <p class="text-gray-700 dark:text-gray-200 mb-4">"UI/UX kreatif, sangat memuaskan!"</p>
+    <p class="font-bold">- Tania, Surabaya</p>
+  </div>
+</div>
+
+<!-- Wrapper untuk Tips Cards -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+  <div class="bg-gray-100 dark:bg-gray-700 p-6 rounded shadow">
+    <h3 class="text-xl font-semibold mb-2">CSS Grid Tips</h3>
+    <p class="text-gray-700 dark:text-gray-200">Membuat layout grid responsif dengan mudah.</p>
+  </div>
+  <div class="bg-gray-100 dark:bg-gray-700 p-6 rounded shadow">
+    <h3 class="text-xl font-semibold mb-2">Dark Mode UX</h3>
+    <p class="text-gray-700 dark:text-gray-200">Menerapkan dark mode agar nyaman digunakan malam hari.</p>
+  </div>
+  <div class="bg-gray-100 dark:bg-gray-700 p-6 rounded shadow">
+    <h3 class="text-xl font-semibold mb-2">React Component Reuse</h3>
+    <p class="text-gray-700 dark:text-gray-200">Tips membuat komponen reusable agar kode lebih bersih.</p>
+  </div>
+</div>
+
+
+<!-- Services Section -->
+<section id="services" class="py-20 bg-gray-100 dark:bg-gray-800 transition-colors duration-500">
+  <div class="max-w-6xl mx-auto px-6 text-center">
+    <h2 class="text-3xl font-bold mb-10">Layanan Saya</h2>
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+      <div class="bg-white dark:bg-gray-700 p-6 rounded shadow hover:shadow-lg transition-transform transform hover:-translate-y-2">
+        <h3 class="text-xl font-semibold mb-2">Web Development</h3>
+        <p class="text-gray-700 dark:text-gray-200">Membangun website modern, responsif, dan interaktif menggunakan HTML, CSS, JS & React.</p>
+      </div>
+      <div class="bg-white dark:bg-gray-700 p-6 rounded shadow hover:shadow-lg transition-transform transform hover:-translate-y-2">
+        <h3 class="text-xl font-semibold mb-2">UI/UX Design</h3>
+        <p class="text-gray-700 dark:text-gray-200">Mendesain antarmuka menarik dengan pengalaman pengguna optimal.</p>
+      </div>
+      <div class="bg-white dark:bg-gray-700 p-6 rounded shadow hover:shadow-lg transition-transform transform hover:-translate-y-2">
+        <h3 class="text-xl font-semibold mb-2">Consultation</h3>
+        <p class="text-gray-700 dark:text-gray-200">Memberikan saran teknis dan strategi untuk proyek digital Anda.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Clients / Partners Section -->
+<section id="clients" class="py-20 bg-white dark:bg-gray-900 transition-colors duration-500">
+  <div class="max-w-6xl mx-auto px-6 text-center">
+    <h2 class="text-3xl font-bold mb-10">Klien & Partner</h2>
+    <div class="grid grid-cols-2 sm:grid-cols-4 md:grid-cols-6 gap-6 items-center">
+      <img src="https://via.placeholder.com/100x50?text=Client1" alt="Client 1" class="mx-auto">
+      <img src="https://via.placeholder.com/100x50?text=Client2" alt="Client 2" class="mx-auto">
+      <img src="https://via.placeholder.com/100x50?text=Client3" alt="Client 3" class="mx-auto">
+      <img src="https://via.placeholder.com/100x50?text=Client4" alt="Client 4" class="mx-auto">
+      <img src="https://via.placeholder.com/100x50?text=Client5" alt="Client 5" class="mx-auto">
+      <img src="https://via.placeholder.com/100x50?text=Client6" alt="Client 6" class="mx-auto">
+    </div>
+  </div>
+</section>
+
+<!-- Back to Top Button -->
+<button id="backToTop" class="fixed bottom-6 right-6 p-3 rounded-full bg-primary text-white shadow-lg hover:bg-secondary transition-colors duration-500 hidden">
+  ↑
+</button>
+
+<!-- Timeline Section -->
+<section id="timeline" class="py-20 bg-gray-100 dark:bg-gray-800 transition-colors duration-500">
+  <div class="max-w-5xl mx-auto px-6">
+    <h2 class="text-3xl font-bold text-center mb-10">Timeline Pendidikan & Karir</h2>
+    <div class="relative border-l-2 border-primary dark:border-secondary pl-6">
+      <div class="mb-10 relative">
+        <h3 class="text-xl font-semibold">2020 - 2022</h3>
+        <p class="text-gray-700 dark:text-gray-300">Frontend Developer Intern di PT XYZ, membangun website e-commerce.</p>
+      </div>
+      <div class="mb-10 relative">
+        <h3 class="text-xl font-semibold">2022 - Sekarang</h3>
+        <p class="text-gray-700 dark:text-gray-300">Freelance Frontend & UI/UX Designer, menangani berbagai proyek client lokal dan internasional.</p>
+      </div>
+      <div class="mb-10 relative">
+        <h3 class="text-xl font-semibold">2023</h3>
+        <p class="text-gray-700 dark:text-gray-300">Menerima penghargaan "Best UI Design 2023" dari WebAwards Indonesia.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Skills Progress Bars -->
+<section id="skills-progress" class="py-20 bg-white dark:bg-gray-900 transition-colors duration-500">
+  <div class="max-w-4xl mx-auto px-6">
+    <h2 class="text-3xl font-bold text-center mb-10">Skill Levels</h2>
+    <div class="space-y-6">
+      <div>
+        <h3 class="font-semibold mb-1">HTML & CSS</h3>
+        <div class="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-4">
+          <div class="bg-primary dark:bg-secondary h-4 rounded-full" style="width: 95%;"></div>
+        </div>
+      </div>
+      <div>
+        <h3 class="font-semibold mb-1">JavaScript</h3>
+        <div class="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-4">
+          <div class="bg-primary dark:bg-secondary h-4 rounded-full" style="width: 90%;"></div>
+        </div>
+      </div>
+      <div>
+        <h3 class="font-semibold mb-1">React JS</h3>
+        <div class="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-4">
+          <div class="bg-primary dark:bg-secondary h-4 rounded-full" style="width: 85%;"></div>
+        </div>
+      </div>
+      <div>
+        <h3 class="font-semibold mb-1">UI/UX Design</h3>
+        <div class="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-4">
+          <div class="bg-primary dark:bg-secondary h-4 rounded-full" style="width: 80%;"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Project Detail Modal -->
+<div id="projectModal" class="fixed inset-0 bg-black bg-opacity-50 flex justify-center items-center hidden z-50">
+  <div class="bg-white dark:bg-gray-800 p-8 rounded-lg max-w-3xl w-full relative">
+    <button id="closeModal" class="absolute top-3 right-3 text-gray-700 dark:text-gray-200 font-bold text-xl">×</button>
+    <h3 id="modalTitle" class="text-2xl font-bold mb-4">Project Title</h3>
+    <p id="modalDescription" class="text-gray-700 dark:text-gray-300 mb-4">Project description goes here.</p>
+    <a href="#" id="modalLink" class="bg-primary text-white px-4 py-2 rounded hover:bg-secondary transition-colors duration-500">Lihat Proyek</a>
+  </div>
+</div>
+
+<!-- Video / Demo Section -->
+<section id="demo" class="py-20 bg-gray-100 dark:bg-gray-800 transition-colors duration-500">
+  <div class="max-w-5xl mx-auto px-6 text-center">
+    <h2 class="text-3xl font-bold mb-10">Demo Project</h2>
+    <div class="aspect-w-16 aspect-h-9">
+      <iframe class="rounded shadow-lg w-full h-64 md:h-96" src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Demo Project Video" allowfullscreen></iframe>
+    </div>
+  </div>
+</section>
+
+<!-- Testimonials Carousel -->
+<section id="testimonials-carousel" class="py-20 bg-white dark:bg-gray-900 transition-colors duration-500">
+  <div class="max-w-5xl mx-auto px-6 text-center">
+    <h2 class="text-3xl font-bold mb-10">Apa Kata Klien?</h2>
+    <div id="carousel" class="overflow-hidden relative">
+      <div class="flex transition-transform duration-500" id="carouselInner">
+        <!-- Testimonial 1 -->
+        <div class="flex-shrink-0 w-full md:w-1/3 px-4">
+          <div class="bg-gray-100 dark:bg-gray-700 p-6 rounded shadow">
+            <p class="text-gray-700 dark:text-gray-200 mb-4">"Kerja cepat dan profesional!"</p>
+            <p class="font-bold">- Deni, Bandung</p>
+          </div>
+        </div>
+        <!-- Testimonial 2 -->
+        <div class="flex-shrink-0 w-full md:w-1/3 px-4">
+          <div class="bg-gray-100 dark:bg-gray-700 p-6 rounded shadow">
+            <p class="text-gray-700 dark:text-gray-200 mb-4">"Desain UI/UX sangat memuaskan."</p>
+            <p class="font-bold">- Wulan, Jakarta</p>
+          </div>
+        </div>
+        <!-- Testimonial 3 -->
+        <div class="flex-shrink-0 w-full md:w-1/3 px-4">
+          <div class="bg-gray-100 dark:bg-gray-700 p-6 rounded shadow">
+            <p class="text-gray-700 dark:text-gray-200 mb-4">"Website cepat dan responsif."</p>
+            <p class="font-bold">- Fajar, Surabaya</p>
+          </div>
+        </div>
+        <!-- Testimonial 4 -->
+        <div class="flex-shrink-0 w-full md:w-1/3 px-4">
+          <div class="bg-gray-100 dark:bg-gray-700 p-6 rounded shadow">
+            <p class="text-gray-700 dark:text-gray-200 mb-4">"Pelayanan luar biasa, sangat direkomendasikan."</p>
+            <p class="font-bold">- Rina, Yogyakarta</p>
+          </div>
+        </div>
+        <!-- Testimonial 5 -->
+        <div class="flex-shrink-0 w-full md:w-1/3 px-4">
+          <div class="bg-gray-100 dark:bg-gray-700 p-6 rounded shadow">
+            <p class="text-gray-700 dark:text-gray-200 mb-4">"Harga terjangkau dan hasil memuaskan."</p>
+            <p class="font-bold">- Budi, Malang</p>
+          </div>
+        </div>
+        <!-- Testimonial 6 -->
+        <div class="flex-shrink-0 w-full md:w-1/3 px-4">
+          <div class="bg-gray-100 dark:bg-gray-700 p-6 rounded shadow">
+            <p class="text-gray-700 dark:text-gray-200 mb-4">"Komunikatif dan selalu update progresnya."</p>
+            <p class="font-bold">- Lestari, Medan</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Carousel controls -->
+      <button id="prev" class="absolute top-1/2 left-2 transform -translate-y-1/2 bg-primary text-white p-2 rounded-full hover:bg-secondary transition-colors">‹</button>
+      <button id="next" class="absolute top-1/2 right-2 transform -translate-y-1/2 bg-primary text-white p-2 rounded-full hover:bg-secondary transition-colors">›</button>
+    </div>
+  </div>
+</section>
+
+
+<!-- Call-to-Action Banner -->
+<section id="cta" class="py-20 text-center transition-colors duration-500">
+  <div class="max-w-4xl mx-auto px-6">
+    <h2 class="text-3xl font-bold mb-4">Siap bekerja sama?</h2>
+    <p class="mb-6">Hubungi saya sekarang untuk proyek web, UI/UX, atau konsultasi digital.</p>
+    <a href="#contact" class="bg-primary text-white px-8 py-3 rounded-full font-semibold hover:bg-secondary transition-colors duration-500">Hubungi Sekarang</a>
+  </div>
+</section>
+
+  <!-- FAQ Section -->
+  <section id="faq" class="py-20 bg-gray-100 dark:bg-gray-800 transition-colors duration-500">
+    <div class="max-w-4xl mx-auto px-6">
+      <h2 class="text-3xl font-bold text-center mb-10">FAQ</h2>
+      <div class="space-y-4">
+        <details class="bg-white dark:bg-gray-700 p-4 rounded shadow">
+          <summary class="font-semibold cursor-pointer">Bagaimana cara menghubungi Tsani?</summary>
+          <p class="mt-2 text-gray-700 dark:text-gray-200">Gunakan form kontak di bagian bawah ini.</p>
+        </details>
+        <details class="bg-white dark:bg-gray-700 p-4 rounded shadow">
+          <summary class="font-semibold cursor-pointer">Apakah ada layanan freelance?</summary>
+          <p class="mt-2 text-gray-700 dark:text-gray-200">Ya, proyek freelance diterima.</p>
+        </details>
+        <details class="bg-white dark:bg-gray-700 p-4 rounded shadow">
+          <summary class="font-semibold cursor-pointer">Berapa lama proyek selesai?</summary>
+          <p class="mt-2 text-gray-700 dark:text-gray-200">1–4 minggu tergantung kompleksitas.</p>
+        </details>
+        <!-- Tambahkan 7+ FAQ lainnya -->
+      </div>
+    </div>
+  </section>
+
+
+<!-- Contact Section -->
+<section id="contact" class="py-20 bg-gray-100 dark:bg-gray-800 transition-colors duration-500">
+  <div class="max-w-4xl mx-auto px-6">
+    <h2 class="text-3xl font-bold text-center mb-10">Kontak Saya</h2>
+    <form class="bg-white dark:bg-gray-700 p-8 rounded shadow space-y-4">
+      <div>
+        <label for="name" class="block mb-2 font-semibold">Nama</label>
+        <input type="text" id="name" class="w-full p-3 rounded border border-gray-300 dark:border-gray-600 bg-gray-50 dark:bg-gray-800 focus:outline-none focus:ring-2 focus:ring-primary transition-colors duration-500" required>
+      </div>
+      <div>
+        <label for="email" class="block mb-2 font-semibold">Email</label>
+        <input type="email" id="email" class="w-full p-3 rounded border border-gray-300 dark:border-gray-600 bg-gray-50 dark:bg-gray-800 focus:outline-none focus:ring-2 focus:ring-primary transition-colors duration-500" required>
+      </div>
+      <div>
+        <label for="message" class="block mb-2 font-semibold">Pesan</label>
+        <textarea id="message" rows="5" class="w-full p-3 rounded border border-gray-300 dark:border-gray-600 bg-gray-50 dark:bg-gray-800 focus:outline-none focus:ring-2 focus:ring-primary transition-colors duration-500" required></textarea>
+      </div>
+      <button type="submit" class="bg-primary text-white px-6 py-3 rounded-full font-semibold hover:bg-secondary transition-colors duration-500">Kirim Pesan</button>
+    </form>
+  </div>
+</section>
+
+<!-- Newsletter Signup -->
+<section id="newsletter" class="py-20 bg-white dark:bg-gray-900 transition-colors duration-500">
+  <div class="max-w-4xl mx-auto px-6 text-center">
+    <h2 class="text-3xl font-bold mb-6">Subscribe Newsletter</h2>
+    <p class="text-gray-700 dark:text-gray-300 mb-6">Dapatkan update proyek terbaru dan tips UI/UX langsung ke email Anda.</p>
+    <form class="flex flex-col sm:flex-row justify-center gap-4">
+      <input type="email" placeholder="Masukkan email Anda" class="p-3 rounded border border-gray-300 dark:border-gray-600 flex-1 focus:outline-none focus:ring-2 focus:ring-primary transition-colors duration-500">
+      <button class="bg-primary text-white px-6 py-3 rounded-full font-semibold hover:bg-secondary transition-colors duration-500">Subscribe</button>
+    </form>
+  </div>
+</section>
+
+<!-- CTA Section -->
+<section id="cta" class="py-20 text-center transition-colors duration-500 bg-white dark:bg-gray-900">
+  <div class="max-w-4xl mx-auto px-6">
+    <h2 class="text-3xl font-bold mb-4 text-gray-900 dark:text-white">Siap bekerja sama?</h2>
+    <p class="mb-6 text-gray-700 dark:text-gray-300">Hubungi saya sekarang untuk proyek web, UI/UX, atau konsultasi digital.</p>
+    <a href="#contact" class="bg-primary text-white px-8 py-3 rounded-full font-semibold hover:bg-secondary transition-colors duration-500">Hubungi Sekarang</a>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-gray-100 dark:bg-gray-800 text-gray-800 dark:text-gray-200 py-10 transition-colors duration-500">
+  <div class="max-w-6xl mx-auto px-6 text-center">
+    <p>&copy; 2025 Tsani Al Fachrizy. All rights reserved.</p>
+    <div class="flex justify-center gap-4 mt-4">
+      <a href="#" class="hover:text-primary transition-colors">Twitter</a>
+      <a href="#" class="hover:text-primary transition-colors">LinkedIn</a>
+      <a href="#" class="hover:text-primary transition-colors">GitHub</a>
+    </div>
+  </div>
+</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

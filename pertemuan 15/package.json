@@ -1,0 +1,13 @@
+{
+  "name": "it-10b",
+  "version": "1.0.0",
+  "main": "Script.js",
+  "type": "module",
+  "scripts": {
+    "start": "node APP.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": ""
+}

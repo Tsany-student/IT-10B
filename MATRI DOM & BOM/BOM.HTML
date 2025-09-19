@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Latihan Window</title>
+</head>
+<body>
+
+  <!-- Tombol untuk menutup jendela -->
+  <button onclick="window.close()">Tutup Jendela</button>
+
+  <!-- Paragraf untuk menampilkan lebar jendela -->
+  <p id="lebarWindow"></p>
+
+  <script>
+    // Fungsi untuk menampilkan lebar window
+    function tampilkanLebarWindow() {
+      const lebar = window.innerWidth;
+      document.getElementById("lebarWindow").textContent = "Lebar jendela saat ini: " + lebar + "px";
+    }
+
+    // Jalankan saat pertama kali halaman dimuat
+    tampilkanLebarWindow();
+
+    // Jalankan setiap kali jendela di-resize
+    window.addEventListener("resize", tampilkanLebarWindow);
+  </script>
+
+</body>
+</html>

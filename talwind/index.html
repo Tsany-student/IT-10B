@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Kartu Produk</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 p-10">
+
+  <!-- Header -->
+  <header class="mb-10 text-center">
+    <h1 class="text-4xl font-bold text-gray-800">Koleksi Produk Terbaru</h1>
+    <p class="text-gray-600 mt-2">Temukan produk terbaik dengan penawaran menarik!</p>
+  </header>
+
+  <!-- Container Utama -->
+  <div class="flex flex-wrap gap-6 justify-center">
+
+    <!-- Kartu 1: Best Seller -->
+    <div class="border-4 border-yellow-400 p-8 rounded-2xl bg-white w-72 transition transform hover:scale-105">
+      <h2 class="text-xl font-bold mb-2">Best Seller</h2>
+      <img src="https://via.placeholder.com/150" alt="Best Seller" class="mb-4 rounded">
+      <p class="text-gray-700 mb-4">Produk paling laris bulan ini!</p>
+      <button class="bg-yellow-400 text-white px-4 py-2 rounded hover:bg-yellow-500 transition">Beli Sekarang</button>
+    </div>
+
+    <!-- Kartu 2: Diskon -->
+    <div class="w-72 border border-dashed border-red-500 py-10 px-6 bg-white rounded-lg shadow-md hover:shadow-xl transition transform hover:-translate-y-2">
+      <h2 class="text-xl font-bold mb-2">Diskon</h2>
+      <img src="https://via.placeholder.com/150" alt="Diskon" class="mb-4 rounded">
+      <p class="text-gray-700 mb-4">Dapatkan potongan harga spesial hingga 50%!</p>
+      <button class="bg-red-500 text-white px-4 py-2 rounded hover:bg-red-600 transition">Ambil Diskon</button>
+    </div>
+
+    <!-- Kartu 3: Stok Terbatas -->
+    <div class="shadow-xl rounded-none mt-8 p-6 bg-white w-72 transition transform hover:scale-105">
+      <h2 class="text-xl font-bold mb-2">Stok Terbatas</h2>
+      <img src="https://via.placeholder.com/150" alt="Stok Terbatas" class="mb-4 rounded">
+      <p class="text-gray-700 mb-4">Segera beli sebelum kehabisan!</p>
+      <button class="bg-gray-800 text-white px-4 py-2 rounded hover:bg-gray-900 transition">Beli Sekarang</button>
+    </div>
+
+    <!-- Kartu 4: Baru -->
+    <div class="border-2 border-green-400 p-6 rounded-lg bg-white w-72 hover:shadow-lg transition">
+      <h2 class="text-xl font-bold mb-2">Produk Baru</h2>
+      <img src="https://via.placeholder.com/150" alt="Produk Baru" class="mb-4 rounded">
+      <p class="text-gray-700 mb-4">Temukan produk terbaru dengan fitur canggih.</p>
+      <button class="bg-green-500 text-white px-4 py-2 rounded hover:bg-green-600 transition">Lihat Detail</button>
+    </div>
+
+    <!-- Kartu 5: Promo Spesial -->
+    <div class="border-2 border-purple-500 p-6 rounded-lg bg-white w-72 hover:shadow-lg transition">
+      <h2 class="text-xl font-bold mb-2">Promo Spesial</h2>
+      <img src="https://via.placeholder.com/150" alt="Promo" class="mb-4 rounded">
+      <p class="text-gray-700 mb-4">Nikmati promo spesial untuk pembelian pertama!</p>
+      <button class="bg-purple-500 text-white px-4 py-2 rounded hover:bg-purple-600 transition">Dapatkan Sekarang</button>
+    </div>
+
+    <!-- Kartu 6: Rekomendasi -->
+    <div class="border-2 border-blue-400 p-6 rounded-lg bg-white w-72 hover:shadow-lg transition">
+      <h2 class="text-xl font-bold mb-2">Rekomendasi</h2>
+      <img src="https://via.placeholder.com/150" alt="Rekomendasi" class="mb-4 rounded">
+      <p class="text-gray-700 mb-4">Produk pilihan yang direkomendasikan untuk Anda.</p>
+      <button class="bg-blue-500 text-white px-4 py-2 rounded hover:bg-blue-600 transition">Lihat Rekomendasi</button>
+    </div>
+
+    <!-- Kartu 7: Limited Edition -->
+    <div class="border-2 border-pink-400 p-6 rounded-lg bg-white w-72 hover:shadow-lg transition">
+      <h2 class="text-xl font-bold mb-2">Limited Edition</h2>
+      <img src="https://via.placeholder.com/150" alt="Limited Edition" class="mb-4 rounded">
+      <p class="text-gray-700 mb-4">Produk edisi terbatas hanya tersedia bulan ini.</p>
+      <button class="bg-pink-500 text-white px-4 py-2 rounded hover:bg-pink-600 transition">Beli Sekarang</button>
+    </div>
+
+    <!-- Kartu 8: Favorit Pelanggan -->
+    <div class="border-2 border-indigo-400 p-6 rounded-lg bg-white w-72 hover:shadow-lg transition">
+      <h2 class="text-xl font-bold mb-2">Favorit Pelanggan</h2>
+      <img src="https://via.placeholder.com/150" alt="Favorit" class="mb-4 rounded">
+      <p class="text-gray-700 mb-4">Produk yang paling disukai pelanggan setia kami.</p>
+      <button class="bg-indigo-500 text-white px-4 py-2 rounded hover:bg-indigo-600 transition">Lihat Detail</button>
+    </div>
+
+  </div>
+
+  <!-- Section CTA -->
+  <section class="mt-16 text-center">
+    <h2 class="text-3xl font-bold mb-4">Ingin Mendapatkan Semua Produk?</h2>
+    <p class="text-gray-700 mb-6">Daftar newsletter kami dan dapatkan penawaran eksklusif langsung ke email Anda.</p>
+    <button class="bg-violet-500 hover:bg-violet-600 text-white px-6 py-3 rounded transition">Daftar Sekarang</button>
+  </section>
+
+  <!-- Footer -->
+  <footer class="mt-20 bg-gray-200 p-6 text-center text-gray-700">
+    &copy; 2025 Tsani Al Fachrizy. Semua hak dilindungi.
+  </footer>
+
+</body>
+</html>

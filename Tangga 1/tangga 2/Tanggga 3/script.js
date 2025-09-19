@@ -1,0 +1,1 @@
+console.log("%cHello, World", "Color: white; font-size: 90px");

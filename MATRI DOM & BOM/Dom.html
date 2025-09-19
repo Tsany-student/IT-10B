@@ -1,0 +1,401 @@
+<!-- Tugas DOM 1 -->
+<!-- <!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Latihan JavaScript</title>
+</head>
+<body>
+
+  <h1 id="judul">Teks Lama</h1>
+
+  <script>
+    // Temukan elemen dengan id 'judul'
+    const elemenJudul = document.getElementById("judul");
+
+    // Ubah teksnya
+    elemenJudul.textContent = "Selamat Datang di Website Saya";
+  </script>
+
+</body>
+</html> -->
+
+
+<!-- Tugas DOM 2 -->
+ <!-- <!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Halaman Latihan</title>
+</head>
+<body>
+
+  <p id="judul-halaman"></p>
+
+  <script>
+    // Menampilkan document.title ke dalam elemen <p>
+    const paragraf = document.getElementById("judul-halaman");
+    paragraf.textContent = "Judul halaman ini adalah: " + document.title;
+
+    // Menampilkan tanggal terakhir dimodifikasi ke dalam console
+    console.log("Halaman terakhir dimodifikasi pada: " + document.lastModified);
+  </script>
+
+</body>
+</html> -->
+
+<!-- Tugas DOM 3 -->
+ <!-- <!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Latihan QuerySelector</title>
+  <style>
+    .tombol {
+      margin: 5px;
+      padding: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  !-- Beberapa tombol dengan class yang sama --
+  <button class="tombol">Tombol 1</button>
+  <button class="tombol">Tombol 2</button>
+  <button class="tombol">Tombol 3</button>
+
+  !-- Sebuah div dengan id="container" berisi beberapa paragraf --
+  <div id="container">
+    <p>Paragraf lama 1</p>
+    <p>Paragraf lama 2</p>
+    <p>Paragraf lama 3</p>
+  </div>
+
+  <script>
+    // Menambahkan border pada semua tombol dengan class "tombol"
+    const semuaTombol = document.querySelectorAll('.tombol');
+    semuaTombol.forEach(function(tombol) {
+      tombol.style.border = "2px solid blue";
+    });
+
+    // Mengubah teks paragraf pertama di dalam #container
+    const paragrafPertama = document.querySelector('#container p');
+    paragrafPertama.textContent = "Paragraf ini sudah diubah dengan JavaScript!";
+  </script>
+
+</body>
+</html> -->
+
+<!-- TUgas DOM 4 -->
+ <!-- <!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Latihan innerHTML & removeAttribute</title>
+</head>
+<body>
+
+  !-- Div kosong untuk kutipan --
+  <div id="quote"></div>
+
+  !-- Tombol pertama (disabled) --
+  <button id="tombolPertama" disabled>Klik Saya</button>
+
+  !-- Tombol kedua untuk mengaktifkan tombol pertama --
+  <button onclick="aktifkanTombol()">Aktifkan Tombol Pertama</button>
+
+  <script>
+    // Mengisi div dengan kutipan favorit menggunakan innerHTML
+    const divQuote = document.getElementById("quote");
+    divQuote.innerHTML = "<em>“Belajar bukan untuk sekolah, tapi untuk hidup.”</em>";
+
+    // Fungsi untuk menghapus atribut disabled dari tombol pertama
+    function aktifkanTombol() {
+      const tombolPertama = document.getElementById("tombolPertama");
+      tombolPertama.removeAttribute("disabled");
+    }
+  </script>
+
+</body>
+</html> -->
+
+<!-- Tugas DOM 5 -->
+<!-- <!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Latihan Kalkulator & Select</title>
+</head>
+<body>
+
+  !-- Kalkulator Penjumlahan --
+  <h2>Kalkulator Penjumlahan</h2>
+  <form id="formKalkulator">
+    <input type="number" id="angka1" placeholder="Angka pertama" required>
+    <input type="number" id="angka2" placeholder="Angka kedua" required>
+    <button type="submit">Jumlahkan</button>
+  </form>
+  <p id="hasil"></p>
+
+  <hr>
+
+  !-- Select Dropdown --
+  <h2>Pilihan Favorit</h2>
+  <label for="pilihan">Pilih sesuatu:</label>
+  <select id="pilihan">
+    <option value="">-- Pilih --</option>
+    <option value="Apel">Apel</option>
+    <option value="Mangga">Mangga</option>
+    <option value="Jeruk">Jeruk</option>
+    <option value="Pisang">Pisang</option>
+  </select>
+  <p id="outputPilihan"></p>
+
+  <script>
+    // Kalkulator Penjumlahan
+    document.getElementById("formKalkulator").addEventListener("submit", function(event) {
+      event.preventDefault(); // Mencegah reload halaman
+
+      const angka1 = parseFloat(document.getElementById("angka1").value);
+      const angka2 = parseFloat(document.getElementById("angka2").value);
+
+      const jumlah = angka1 + angka2;
+
+      document.getElementById("hasil").textContent = "Hasil penjumlahan: " + jumlah;
+    });
+
+    // Dropdown event change
+    document.getElementById("pilihan").addEventListener("change", function() {
+      const nilai = this.value;
+      const output = document.getElementById("outputPilihan");
+
+      if (nilai) {
+        output.textContent = "Kamu memilih: " + nilai;
+      } else {
+        output.textContent = "";
+      }
+    });
+  </script>
+
+</body>
+</html> -->
+
+<!-- Tugas DOM 6 -->
+<!-- <!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Latihan Font & Password Input</title>
+  <style>
+    #teks {
+      font-size: 16px;
+    }
+
+    input[type="password"] {
+      padding: 8px;
+      margin-top: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  Paragraf dan Tombol
+  <h2>Ubah Ukuran Font</h2>
+  <p id="teks">Ini adalah paragraf yang bisa kamu ubah ukurannya.</p>
+  <button onclick="perbesarFont()">Perbesar Font</button>
+  <button onclick="perkecilFont()">Perkecil Font</button>
+
+  <hr>
+
+  Input Password
+  <h2>Input Password</h2>
+  <input type="password" id="password" placeholder="Masukkan password...">
+
+  <script>
+    // Fungsi perbesar font
+    function perbesarFont() {
+      const paragraf = document.getElementById("teks");
+      let ukuran = parseFloat(window.getComputedStyle(paragraf).fontSize);
+      paragraf.style.fontSize = (ukuran + 2) + "px";
+    }
+
+    // Fungsi perkecil font
+    function perkecilFont() {
+      const paragraf = document.getElementById("teks");
+      let ukuran = parseFloat(window.getComputedStyle(paragraf).fontSize);
+      paragraf.style.fontSize = (ukuran - 2) + "px";
+    }
+
+    // Ubah border input password saat diketik
+    const inputPassword = document.getElementById("password");
+    inputPassword.addEventListener("input", function() {
+      this.style.border = "2px solid green";
+    });
+  </script>
+
+</body>
+</html> -->
+
+<!-- Tugas DOM 7 -->
+ <!-- <!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Animasi Denyut Lingkaran</title>
+  <style>
+    #lingkaran {
+      width: 100px;
+      height: 100px;
+      background-color: crimson;
+      border-radius: 50%;
+      margin: 50px auto;
+      transition: transform 0.3s ease-in-out;
+    }
+  </style>
+</head>
+<body>
+
+  <div id="lingkaran"></div>
+
+  <script>
+    const lingkaran = document.getElementById("lingkaran");
+    let membesar = false;
+
+    setInterval(() => {
+      if (membesar) {
+        lingkaran.style.transform = "scale(1)";
+      } else {
+        lingkaran.style.transform = "scale(1.1)";
+      }
+      membesar = !membesar;
+    }, 500); // Ganti setiap 0.5 detik
+  </script>
+
+</body>
+</html> -->
+
+<!-- Tugas DOM 8 -->
+ <!-- <!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Latihan Keyup & Dblclick</title>
+  <style>
+    /* Class untuk border merah */
+    .border-merah {
+      border: 3px solid red;
+    }
+
+    img {
+      width: 200px;
+      height: auto;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  Input teks
+  <h2>Input Teks</h2>
+  <input type="text" id="inputTeks" placeholder="Ketik sesuatu...">
+
+  <hr>
+
+  Gambar
+  <h2>Gambar Klik Ganda</h2>
+  <img id="gambar" src="https://via.placeholder.com/200" alt="Contoh Gambar">
+
+  <script>
+    // Event keyup pada input teks
+    const inputTeks = document.getElementById("inputTeks");
+    inputTeks.addEventListener("keyup", function () {
+      console.log("Isi input:", this.value);
+    });
+
+    // Event dblclick pada gambar
+    const gambar = document.getElementById("gambar");
+    gambar.addEventListener("dblclick", function () {
+      this.classList.add("border-merah");
+    });
+  </script>
+
+</body>
+</html> -->
+
+<!-- Tugas DOM 9 -->
+ <!-- <!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Latihan nextElementSibling & parentElement</title>
+  <style>
+    .highlight {
+      background-color: yellow;
+      padding: 10px;
+      border: 2px dashed orange;
+    }
+  </style>
+</head>
+<body>
+
+  <div id="konten">
+    <h2>Judul Artikel</h2>
+    <p>Paragraf lama yang akan diubah.</p>
+  </div>
+
+  <script>
+    // 1. Pilih h2, lalu pilih p di bawahnya menggunakan nextElementSibling
+    const h2 = document.querySelector('#konten h2');
+    const paragraf = h2.nextElementSibling;
+    paragraf.textContent = "Ini adalah paragraf yang sudah diperbarui lewat JavaScript.";
+
+    // 2. Pilih paragraf, lalu pilih parent-nya (div) dan tambahkan class highlight
+    const divParent = paragraf.parentElement;
+    divParent.classList.add("highlight");
+  </script>
+
+</body>
+</html> -->
+
+<!-- Tugas DOM 10 -->
+ <!-- <!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Latihan Loop & Gaya</title>
+  <style>
+    img {
+      width: 150px;
+      height: auto;
+      margin: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  !-- Beberapa paragraf --
+  <p>Paragraf pertama</p>
+  <p>Paragraf kedua</p>
+  <p>Paragraf ketiga</p>
+
+  !-- Beberapa gambar --
+  <img src="https://via.placeholder.com/150" alt="Gambar 1">
+  <img src="https://via.placeholder.com/150" alt="Gambar 2">
+  <img src="https://via.placeholder.com/150" alt="Gambar 3">
+
+  <script>
+    // ✅ Ubah warna semua paragraf
+    const semuaParagraf = document.getElementsByTagName("p");
+    for (let paragraf of semuaParagraf) {
+      paragraf.style.color = "blue";
+    }
+
+    // ✅ Tambahkan border ke semua gambar
+    const semuaGambar = document.querySelectorAll("img");
+    semuaGambar.forEach(function(gambar) {
+      gambar.style.border = "3px solid green";
+    });
+  </script>
+
+</body>
+</html> -->
